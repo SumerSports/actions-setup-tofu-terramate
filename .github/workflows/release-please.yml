@@ -21,4 +21,4 @@ jobs:
       # https://github.com/googleapis/release-please/blob/main/docs/manifest-releaser.md
       - uses: googleapis/release-please-action@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.GH_SUMERDEVOPS_TOKEN }}
